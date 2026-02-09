@@ -1,0 +1,32 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08111F" />
+      <stop offset="100%" stop-color="#13223A" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="24" fill="url(#bg)" />
+  <rect x="24" y="24" width="1152" height="652" rx="18" fill="#0F1C31" stroke="#314963" stroke-width="2" />
+
+  <circle cx="58" cy="58" r="8" fill="#ef4444" />
+  <circle cx="84" cy="58" r="8" fill="#f59e0b" />
+  <circle cx="110" cy="58" r="8" fill="#22c55e" />
+
+  <text x="44" y="104" fill="#DCE7F5" font-size="18" font-family="JetBrains Mono, Menlo, monospace">$ opt-pricer price --spot 100 --strike 100 --maturity 1.0 --rate 0.05 --vol 0.2</text>
+
+  <rect x="44" y="128" width="1112" height="312" rx="12" fill="#12243E" stroke="#355378" />
+  <text x="64" y="165" fill="#9FD4FF" font-size="14" font-family="JetBrains Mono, Menlo, monospace">black_scholes  : 10.450584</text>
+  <text x="64" y="192" fill="#9FD4FF" font-size="14" font-family="JetBrains Mono, Menlo, monospace">binomial_crr   : 10.446585</text>
+  <text x="64" y="219" fill="#9FD4FF" font-size="14" font-family="JetBrains Mono, Menlo, monospace">monte_carlo    : 10.465195</text>
+  <text x="64" y="246" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">delta          : 0.636831</text>
+  <text x="64" y="273" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">gamma          : 0.018762</text>
+  <text x="64" y="300" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">vega           : 37.524035</text>
+  <text x="64" y="327" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">theta          : -6.414028</text>
+  <text x="64" y="354" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">rho            : 53.232482</text>
+
+  <rect x="44" y="466" width="1112" height="190" rx="12" fill="#12243E" stroke="#355378" />
+  <text x="64" y="503" fill="#7FF2CF" font-size="14" font-family="JetBrains Mono, Menlo, monospace">$ opt-pricer surface --spot 100 --rate 0.03 --chain samples/option_chain.csv</text>
+  <text x="64" y="532" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">maturity=0.25  iv_min=0.174149  iv_avg=0.188884  iv_max=0.197594</text>
+  <text x="64" y="559" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">maturity=0.50  iv_min=0.185545  iv_avg=0.191861  iv_max=0.198719</text>
+  <text x="64" y="586" fill="#DCE7F5" font-size="14" font-family="JetBrains Mono, Menlo, monospace">maturity=1.00  iv_min=0.185680  iv_avg=0.190462  iv_max=0.196624</text>
+</svg>

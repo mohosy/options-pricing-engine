@@ -1,0 +1,29 @@
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class OptionContract:
+    strike: float
+    maturity: float
+    is_call: bool = True
+    is_american: bool = False
+
+    def __post_init__(self) -> None:
+        if self.strike <= 0:
+            raise ValueError("strike must be positive")
+        if self.maturity <= 0:
+            raise ValueError("maturity must be positive")
+
+
+@dataclass(frozen=True)
+class MarketState:
+    spot: float
+    rate: float
+    volatility: float
+    dividend_yield: float = 0.0
+
+    def __post_init__(self) -> None:
+        if self.spot <= 0:
+            raise ValueError("spot must be positive")
+        if self.volatility <= 0:
+            raise ValueError("volatility must be positive")
